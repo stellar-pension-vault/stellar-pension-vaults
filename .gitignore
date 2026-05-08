@@ -1,0 +1,15 @@
+# Rust build artifacts
+contracts/target/
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
